@@ -1,0 +1,146 @@
+﻿<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>OH GIRL</title>
+
+<style>
+
+html,body{
+margin:0;
+padding:0;
+background:#f5f5f5;
+}
+
+.page{
+position:relative;
+max-width:420px;
+margin:auto;
+}
+
+/* фон */
+
+.bg{
+width:100%;
+display:block;
+position:relative;
+z-index:1;
+}
+
+/* відео */
+
+video{
+position:absolute;
+width:34%;
+aspect-ratio:3/4;
+object-fit:cover;
+border-radius:18px;
+z-index:2;
+}
+
+/* позиції відео */
+
+.video1{top:42%;left:9%;}
+.video2{top:42%;right:9%;}
+
+.video3{top:70%;left:9%;}
+.video4{top:70%;right:9%;}
+
+/* кнопки товарів */
+
+button{
+position:absolute;
+width:34%;
+aspect-ratio:3/4;
+background:transparent;
+border:none;
+cursor:pointer;
+z-index:3;
+}
+
+.btn1{top:37%;left:8%;}
+.btn2{top:37%;right:8%;}
+
+.btn3{top:60%;left:8%;}
+.btn4{top:60%;right:8%;}
+
+/* кнопки соцмереж */
+
+.instagram{
+position:absolute;
+bottom:2.6%;
+right:16%;
+width:8%;
+aspect-ratio:1/1;
+background:transparent;
+border:none;
+cursor:pointer;
+z-index:5;
+}
+
+.telegram{
+position:absolute;
+bottom:2.6%;
+right:6%;
+width:8%;
+aspect-ratio:1/1;
+background:transparent;
+border:none;
+cursor:pointer;
+z-index:5;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="page">
+
+<img src="images/shop.png" class="bg">
+
+<!-- відео -->
+
+<video class="video1" autoplay muted loop playsinline>
+<source src="videos/product1.mp4" type="video/mp4">
+</video>
+
+<video class="video2" autoplay muted loop playsinline>
+<source src="videos/product2.mp4" type="video/mp4">
+</video>
+
+<video class="video3" autoplay muted loop playsinline>
+<source src="videos/product3.mp4" type="video/mp4">
+</video>
+
+<video class="video4" autoplay muted loop playsinline>
+<source src="videos/product4.mp4" type="video/mp4">
+</video>
+
+<!-- кнопки товарів -->
+
+<a href="product1.html"><button class="btn1"></button></a>
+<a href="product2.html"><button class="btn2"></button></a>
+
+<a href="product3.html"><button class="btn3"></button></a>
+<a href="product4.html"><button class="btn4"></button></a>
+
+<!-- соцмережі -->
+
+<a href="https://www.instagram.com/ohgirl.ua?igsh=eDUzdjBzOWs3N2dr&utm_source=qr" target="_blank">
+<button class="instagram"></button>
+</a>
+
+<a href="https://t.me/iamosa" target="_blank">
+<button class="telegram"></button>
+</a>
+
+</div>
+
+</body>
+</html>

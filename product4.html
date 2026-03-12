@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>OH GIRL</title>
+
+<style>
+
+html,body{
+margin:0;
+padding:0;
+background:#f5f5f5;
+}
+
+.page{
+position:relative;
+max-width:420px;
+margin:auto;
+}
+
+/* фон сторінки */
+
+.bg{
+width:100%;
+display:block;
+position:relative;
+z-index:1;
+}
+
+/* відео */
+
+video{
+position:absolute;
+width:53%;
+aspect-ratio:3/4;
+object-fit:cover;
+border-radius:20px;
+z-index:2;
+}
+
+/* позиція відео */
+
+.video-main{
+top:122px;
+left:6%;
+}
+
+/* кнопка замовити */
+
+.order-btn{
+position:absolute;
+top:410px;
+right:6%;
+width:44%;
+height:50px;
+background:transparent;
+border:none;
+cursor:pointer;
+z-index:3;
+}
+
+/* соцмережі */
+
+.instagram{
+position:absolute;
+bottom:2.5%;
+right:16%;
+width:7%;
+aspect-ratio:1/1;
+background:transparent;
+border:none;
+cursor:pointer;
+z-index:5;
+}
+
+.telegram{
+position:absolute;
+bottom:2.5%;
+right:6%;
+width:7%;
+aspect-ratio:1/1;
+background:transparent;
+border:none;
+cursor:pointer;
+z-index:5;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="page">
+
+<img src="images/product4.png" class="bg">
+
+<!-- відео -->
+
+<video class="video-main" autoplay muted loop playsinline>
+<source src="videos/product4.mp4" type="video/mp4">
+</video>
+
+<!-- кнопка замовлення -->
+
+<a href="order.html">
+<button class="order-btn"></button>
+</a>
+
+<!-- соцмережі -->
+
+<a href="https://www.instagram.com/ohgirl.ua?igsh=eDUzdjBzOWs3N2dr&utm_source=qr" target="_blank">
+<button class="instagram"></button>
+</a>
+
+<a href="https://t.me/iamosa" target="_blank">
+<button class="telegram"></button>
+</a>
+
+</div>
+
+</body>
+</html>
